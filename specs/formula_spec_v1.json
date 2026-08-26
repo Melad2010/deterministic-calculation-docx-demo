@@ -1,0 +1,26 @@
+{
+  "formula_id": "synthetic-hazard-index-v1",
+  "version": "1.0.0",
+  "canonical_unit": "mg/kg",
+  "display_places": 4,
+  "target_hazard_index": "1.0000",
+  "non_detect_policy": {
+    "qualifier": "<",
+    "substitution_fraction": "0.5",
+    "requires_technician_review": true
+  },
+  "unit_to_mg_per_kg": {
+    "mg/kg": "1",
+    "ug/kg": "0.001"
+  },
+  "analytes": {
+    "arsenic": {
+      "threshold_mg_per_kg": "20",
+      "weight": "1"
+    },
+    "lead": {
+      "threshold_mg_per_kg": "100",
+      "weight": "1"
+    }
+  }
+}
